@@ -133,6 +133,9 @@
       "description": "Only compile",
       "steps": [
         {
+          "exec": "node node_modules/typescript-native/bin/tsc --noEmit"
+        },
+        {
           "exec": "jsii --silence-warnings=reserved-word"
         }
       ]

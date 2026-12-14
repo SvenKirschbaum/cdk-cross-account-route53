@@ -29,6 +29,7 @@ const project = new awscdk.AwsCdkConstructLibrary({
     '@aws-sdk/client-sts',
     '@aws-sdk/credential-providers',
     '@types/aws-lambda',
+    'typescript-native@npm:typescript@7.0.2',
   ],
   renovatebot: true,
   renovatebotOptions: {
@@ -68,6 +69,9 @@ new javascript.UpgradeDependencies(project, {
 
 project.eslint?.allowDefaultProjectFiles('.projenrc.js');
 
+// jsii builds the package; ts-jest and ESLint continue using the JavaScript compiler API.
+project.addDevDeps('typescript@6.0.3', '@typescript-eslint/eslint-plugin@^8.75.0', '@typescript-eslint/parser@^8.75.0');
+project.compileTask.prependExec('node node_modules/typescript-native/bin/tsc --noEmit');
 // The PR title validator reads metadata and does not modify the pull request.
 project.tryFindObjectFile('.github/workflows/pull-request-lint.yml').patch(
   JsonPatch.replace('/jobs/validate/permissions/pull-requests', 'read'),
