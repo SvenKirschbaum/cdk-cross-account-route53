@@ -68,6 +68,10 @@ new javascript.UpgradeDependencies(project, {
 
 project.eslint?.allowDefaultProjectFiles('.projenrc.js');
 
+// The PR title validator reads metadata and does not modify the pull request.
+project.tryFindObjectFile('.github/workflows/pull-request-lint.yml').patch(
+  JsonPatch.replace('/jobs/validate/permissions/pull-requests', 'read'),
+);
 
 // Remove default options defined via parent template
 project.tryFindObjectFile('renovate.json5').patch(
