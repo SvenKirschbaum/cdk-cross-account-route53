@@ -13,6 +13,8 @@
     "jsii-docgen",
     "jsii-rosetta",
     "jsii",
+    "typescript-native",
+    "typescript",
     "aws-cdk-lib",
     "constructs",
     "projen",
