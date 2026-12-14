@@ -36,20 +36,20 @@
     "organization": false
   },
   "devDependencies": {
-    "@aws-sdk/client-route-53": "3.1177.0",
-    "@aws-sdk/client-sts": "3.1177.0",
-    "@aws-sdk/credential-providers": "3.1177.0",
+    "@aws-sdk/client-route-53": "3.1189.0",
+    "@aws-sdk/client-sts": "3.1189.0",
+    "@aws-sdk/credential-providers": "3.1189.0",
     "@stylistic/eslint-plugin": "^2",
-    "@types/aws-lambda": "8.10.164",
+    "@types/aws-lambda": "8.10.165",
     "@types/jest": "30.0.0",
-    "@types/node": "24.19.4",
-    "@typescript-eslint/eslint-plugin": "^8",
-    "@typescript-eslint/parser": "^8",
+    "@types/node": "24.19.5",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "aws-cdk-lib": "2.259.0",
     "commit-and-tag-version": "^13",
     "constructs": "10.5.1",
     "eslint": "^9",
-    "eslint-import-resolver-typescript": "4.4.5",
+    "eslint-import-resolver-typescript": "4.4.6",
     "eslint-plugin-import": "2.32.0",
     "jest": "30.5.2",
     "jest-junit": "^17",
@@ -60,7 +60,8 @@
     "jsii-rosetta": "~5.9.0",
     "projen": "^0.105.34",
     "ts-jest": "29.4.15",
-    "typescript": "6.0.3"
+    "typescript": "6.0.3",
+    "typescript-native": "npm:typescript@7.0.2"
   },
   "peerDependencies": {
     "aws-cdk-lib": "^v2.259.0",
