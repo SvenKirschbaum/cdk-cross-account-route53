@@ -29,10 +29,10 @@
     jsonschema "^1.5.0"
     semver "^7.8.5"
 
-"@aws-sdk/client-route-53@3.1196.0":
-  version "3.1196.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/client-route-53/-/client-route-53-3.1196.0.tgz#e3b07f4377221f0190c4ee768c70dac1e45e7b6b"
-  integrity sha512-vDDqgu8TJkB45OK+nc/ojMAYEOFSBide48Iak0YrwFlPtDfolTyLc+HgT3vOzX332UcnQ2gPNsg30bMPuMFk5A==
+"@aws-sdk/client-route-53@3.1197.0":
+  version "3.1197.0"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/client-route-53/-/client-route-53-3.1197.0.tgz#da149cfab49ee60cd6e88df25457c5523e13bb66"
+  integrity sha512-OAfeVx6Zn99xQkgdhoVyYZ8g1SgKFNkPXsC/4s+p4iWcAsG1aBlKfJIczXyOJNAKgD25EGheXoLbK3fA/KoF1w==
   dependencies:
     "@aws-sdk/core" "^3.982.2"
     "@aws-sdk/credential-provider-node" "^3.973.2"
@@ -44,10 +44,10 @@
     "@smithy/types" "^4.21.0"
     tslib "^2.6.2"
 
-"@aws-sdk/client-sts@3.1196.0":
-  version "3.1196.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/client-sts/-/client-sts-3.1196.0.tgz#2412949ea1564d5f5e5dabea75f3386762105344"
-  integrity sha512-9c1aIaA4H3VJWKZHm0Z456tYyEHdGOgtyaPxdEeIK8MmJEMalkfNbSQMcNveabpdt8GOmGqUuYxhm1nm6Ex0Lg==
+"@aws-sdk/client-sts@3.1197.0":
+  version "3.1197.0"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/client-sts/-/client-sts-3.1197.0.tgz#79c491ff673a91513ebd95f08c44c32f72374738"
+  integrity sha512-s4Iigf9GwF5K9bpAX17+a+/6QuM7JIqjkDjdqMHqK0AZgIOXp8pDWUUAZdwKPQrdI1YdyKfZPoNj6gLwtgBTZw==
   dependencies:
     "@aws-sdk/core" "^3.982.2"
     "@aws-sdk/credential-provider-node" "^3.973.2"
@@ -194,10 +194,10 @@
     "@smithy/types" "^4.21.0"
     tslib "^2.6.2"
 
-"@aws-sdk/credential-providers@3.1196.0":
-  version "3.1196.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/credential-providers/-/credential-providers-3.1196.0.tgz#ca6833afd2d58be9ec0b6a759b52206ac5b9c488"
-  integrity sha512-DtO0UveRflnakHdCdmENXVtklLOJ4mIeh4JVoIAc30r9hknVdyiyBNPnERzdTQPIRRL/4CYr/OXPzYDKFTbDLQ==
+"@aws-sdk/credential-providers@3.1197.0":
+  version "3.1197.0"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/credential-providers/-/credential-providers-3.1197.0.tgz#2d2822a87a5c2550bbd6ff988447716b5b299c60"
+  integrity sha512-1hV0dhpozwwdNm5apDO/So899rpMSL+929SnWuIINroZakwR+qLcrjRfvw1tQGK1acypQ0XMIA+Qhawf4xp5Bg==
   dependencies:
     "@aws-sdk/core" "^3.982.2"
     "@aws-sdk/credential-provider-cognito-identity" "^3.973.2"
